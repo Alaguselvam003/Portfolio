@@ -189,7 +189,7 @@ Update the skill categories in the skills section:
 
 For issues or questions, contact:
 - Email: alaguselvam062004@gmail.com
-- LinkedIn: linkedin.com/in/alagu-selvam-757a99250
+- LinkedIn: linkedin.com/in/alaguselvam
 - GitHub: github.com/Alaguselvam003
 
 ---
